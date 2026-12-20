@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Velký Školní Slabikář 2026</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="manifest" href="manifest.json">
+</head>
+<body>
+
+<header class="app-header">
+  <div class="brand">
+    <img src="img/maskot.svg" alt="Maskot" class="brand-logo">
+    <div>
+      <h1>Velký Slabikář 2026</h1>
+      <span class="subtitle">Čtecí karty a škola hrou</span>
+    </div>
+  </div>
+  <div class="controls">
+    <label class="voice-toggle">
+      <input type="checkbox" id="voiceEnabled" checked>
+      <span>🔊 Hlas</span>
+    </label>
+    <div class="stars-badge">⭐ <span id="starCount">0</span></div>
+  </div>
+</header>
+
+<nav id="subjectNav" class="main-nav">
+  <button class="active" data-tab="slabikar">📖 Slabikář</button>
+  <button data-tab="matematika">🔢 Matematika</button>
+  <button data-tab="prvouka">🌿 Prvouka</button>
+  <button data-tab="anglictina">🇬🇧 Angličtina</button>
+</nav>
+
+<main class="container">
+  <div class="book-page" id="appCard"></div>
+</main>
+
+<script src="js/data.js"></script>
+<script src="js/app.js"></script>
+<script>
+  if ('serviceWorker' in navigator) {
+    navigator.serviceWorker.register('./sw.js');
+  }
+</script>
+</body>
+</html>

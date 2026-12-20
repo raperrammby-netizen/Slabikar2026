@@ -1,0 +1,20 @@
+# Jak projekt otevřít a upravovat v aplikaci Acode (Android)
+
+Tento projekt je čistá webová aplikace (HTML + CSS + JavaScript) rozdělená do přehledných souborů, abyste ji mohli v **Acode** snadno editovat, přidávat další stránky i vlastní fotky.
+
+## Struktura složek
+- `index.html` – hlavní obrazovka aplikace (hlavička, přepínání předmětů)
+- `css/style.css` – barvy, písmo, vzhled kroužků kolem písmen a kartiček
+- `js/data.js` – **zde jsou uložené všechny stránky slabikáře, texty, obrázky a otázky** (nejlepší místo pro společné dopisování dalších stránek!)
+- `js/app.js` – logika hry (kroužkování písmen, počítání hvězdiček, hlasové předčítání)
+- `img/` – složka pro obrázky a fotky (`.svg`, `.jpg`, `.png`)
+
+## Postup spuštění v Acode
+1. Stáhněte soubor `slabikar_acode_projekt.zip` do mobilu/tabletu.
+2. V aplikaci **Acode** (nebo ve správci souborů) archiv rozbalte do své pracovní složky (např. `Download/slabikar_acode`).
+3. V Acode otevřete složku projektu (`Open folder`) a klikněte na soubor `index.html`.
+4. V pravém horním rohu Acode klepněte na **ikonu přehrávání (trojúhelníček ▶)** – aplikace se okamžitě spustí v náhledu prohlížeče.
+
+## Jak vložit vlastní fotku na stránku
+1. Nahrajte libovolnou fotku (např. `pejsek.jpg`) do složky `img/`.
+2. Otevřete soubor `js/data.js` a u příslušné stránky změňte řádek `image: 'img/vcela.svg'` na `image: 'img/pejsek.jpg'`.
